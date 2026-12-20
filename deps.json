@@ -1,0 +1,12 @@
+[
+  {
+    "pname": "Microsoft.AspNetCore.OpenApi",
+    "version": "11.0.0",
+    "hash": "sha256-Y0VBsnnXsVmWEpo6O8PPBGwg0uW3mqxtRafN2ZNYIFI="
+  },
+  {
+    "pname": "Microsoft.OpenApi",
+    "version": "3.11.0",
+    "hash": "sha256-lbn3Vk2/hYpo70I3ygNO3NCdhlHeqJuU//h6dPaRxBk="
+  }
+]
